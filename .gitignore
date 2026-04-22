@@ -1,0 +1,17 @@
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# Streamlit
+.streamlit/config.toml
+.streamlit/secrets.toml
+
+# Project Specific
+resumes/
+!resumes/sample_resume.pdf  # Keep only the sample, ignore real resumes

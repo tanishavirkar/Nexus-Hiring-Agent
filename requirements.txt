@@ -1,0 +1,21 @@
+# 🚀 Talent-Flow: AI Recruitment Multi-Agent System
+
+**Talent-Flow** is an autonomous AI agent team built with **CrewAI** and **Gemini 2.5 Flash** to streamline resume screening and candidate analysis.
+
+## 🛠️ Tech Stack
+- **Framework:** CrewAI
+- **LLM:** Google Gemini 2.5 Flash / 1.5 Flash
+- **Frontend:** Streamlit
+- **Tools:** PDFSearchTool, PyPDF
+
+## 🤖 The Crew
+- **Technical Recruiter Agent:** Specialized in parsing complex technical resumes and extracting skills using the `FileReadTool`.
+
+## ⚙️ Setup
+1. Clone the repo: `git clone <your-url>`
+2. Install dependencies: `pip install -r requirements.txt`
+3. Add your `GEMINI_API_KEY` to a `.env` file.
+4. Run the app: `streamlit run app.py`
+
+---
+*Developed by Tanisha | MPSTME (NMIMS) M.Tech AI*
